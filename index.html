@@ -247,4 +247,15 @@ function continueAfterOrder(){showStore();window.scrollTo({top:0,behavior:'smoot
 function toast(t){let el=document.getElementById('toast');el.textContent=t;el.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.style.display='none',2500)}
 document.getElementById('search').addEventListener('input',renderProducts);renderProducts();
 </script>
-</body></html>
+ <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+  const SUPABASE_URL = "https://vcjrusismnzqqvnwkafv.supabase.co";
+  const SUPABASE_KEY = "sb_publishable_t74N6iajfn5IqPn1AsWyeg_Lzsh3EUS";
+
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+  );
+</script>
+</body>
+</html>
